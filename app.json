@@ -40,6 +40,17 @@
       "typedRoutes": true,
       "reactCompiler": true,
       "baseUrl": "/tracker-app"
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "fff53c38-a7df-4086-99a0-487c7feca5f7"
+      }
+    },
+    "owner": "eveopeepo"
   }
 }
